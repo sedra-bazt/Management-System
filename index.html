@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./main.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <title>cruds</title>
+</head>
+<body>
+    <div class="head">
+        <h2>cruds</h2>
+        <p>product management sysytem</p>
+    </div>
+    <div class="inputs">
+        <input type="text" placeholder="title" id="title">
+        <div class="box">
+            <input type="number" onkeyup="getTotal()" id="price" placeholder="price">
+            <input type="number"  onkeyup="getTotal()" id="taxs" placeholder="taxs">
+            <input type="number" onkeyup="getTotal()" id="ads" placeholder="ads">
+            <input type="number"  onkeyup="getTotal()" id="discount" placeholder="discount"> 
+            <small id="total"></small>
+        </div>
+        <input type="number" placeholder="count" id="count">
+        <input type="text" placeholder="category " id="category">
+        <button id="create">create</button>
+    </div>
+    <div class="output">
+      <div class="divsearch">
+        <input type="text"   onkeyup="searchData(this.value)" placeholder="search" id="search">
+        <div class="btnsearch">
+            <button id="searchtitle" onclick="searchMood(this.id)" >search by title</button>
+            <button id="searchcategory" onclick="searchMood(this.id)">search by category</button>
+        </div>
+       
+      </div>
+      <div id="All"> 
+        
+      </div>
+    
+      <table>
+        <tr>
+            <th>id</th>
+            <th>title</th>
+            <th>price</th>
+            <th>taxes</th>
+            <th>ads</th>
+            <th>discount</th>
+            <th>totla</th>
+            <th>category</th>
+            <th>update</th>
+            <th>delete</th>
+        </tr>
+        <tbody id="body">
+          
+        </tbody>
+      </table>
+
+    </div>
+ 
+    <script src="main.js"></script>
+</body>
+</html>
